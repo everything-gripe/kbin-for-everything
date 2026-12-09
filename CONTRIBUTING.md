@@ -1,11 +1,25 @@
-﻿# Contributing to Kbin for Everything
+﻿# Contributing to Mbin for Everything
 
-Contributions are welcome! If you would like to contribute to Kbin for Everything, please follow these guidelines:
+Thank you for considering contributing!
 
-1. Fork the repository.
-2. Create a new branch for your contribution.
-3. Make your changes and commit them with descriptive messages.
-4. Submit a pull request, explaining the purpose and details of your contribution.
-5. Ensure your code adheres to the project's coding standards and passes any tests.
+## Development
 
-By contributing to Kbin for Everything, you agree to license your contributions under the [ISC License](LICENSE.md).
+```bash
+npm install
+npm run build
+npm test
+npm run smoke   # optional live check against MBIN_API_BASE / kbin.earth
+```
+
+The GitHub repository remains `everything-gripe/kbin-for-everything`; the npm package name is `mbin-for-everything`.
+
+## Pull requests
+
+1. Branch from `master`
+2. Keep writes on `BaseService` unless you are intentionally adding authenticated Mbin mutations
+3. Prefer URI helpers in `src/uri.ts` for `host:entity` ↔ `name@host` conversions
+4. Run `npm test` before opening a PR
+
+## License
+
+Contributions are licensed under the ISC License.
